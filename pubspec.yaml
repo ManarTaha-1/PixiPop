@@ -1,0 +1,34 @@
+name: pixipop
+description: A photo editing Flutter application
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  cupertino_icons: ^1.0.2
+  
+  # Image Picking & Editing
+  image_picker: ^1.0.4
+  image_cropper: ^11.0.0
+  
+  # Image Saving
+  image_gallery_saver: ^2.0.3
+  
+  # Permissions
+  permission_handler: ^11.0.1
+  
+  # Path Provider
+  path_provider: ^2.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
